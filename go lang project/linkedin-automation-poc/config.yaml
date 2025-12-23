@@ -1,0 +1,5 @@
+browser:
+  headless: false
+search:
+  keyword: "software engineer"
+  max_profiles: 20
